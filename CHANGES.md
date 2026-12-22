@@ -1,6 +1,7 @@
 # SVG-Edit CHANGES
 
 ## Unreleased
+- Fix: respect explicit background image and notice preferences, including empty and false values.
 - Fix: importing distinct SVG files keeps each drawing's own shapes and styles.
 - Fix: the published SVG Canvas TypeScript declarations include `importSvgString`.
 - Localization: clarify Hindi file prompts and translate clipboard conflict choices.

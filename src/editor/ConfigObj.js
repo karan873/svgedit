@@ -409,17 +409,17 @@ export default class ConfigObj {
     }
     Object.entries(opts).forEach(([key, val]) => {
       // Only allow prefs defined in configObj.defaultPrefs or...
-      if (this.defaultPrefs[key]) {
+      if ({}.hasOwnProperty.call(this.defaultPrefs, key) && val !== undefined) {
         if (cfgCfg.overwrite === false && (
           this.curConfig.preventAllURLConfig ||
-          this.curPrefs[key])
+          {}.hasOwnProperty.call(this.curPrefs, key))
         ) {
           return
         }
         if (cfgCfg.allowInitialUserOverride === true) {
           this.defaultPrefs[key] = val
         } else {
-          this.pref(key, val)
+          this.pref(key, val, true)
         }
       } else if (['extensions', 'userExtensions', 'allowedOrigins'].includes(key)) {
         if (cfgCfg.overwrite === false &&

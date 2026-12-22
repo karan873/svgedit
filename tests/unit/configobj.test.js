@@ -30,6 +30,18 @@ describe('ConfigObj', () => {
     expect(cfg.defaultPrefs.lang).toBe('fr')
   })
 
+  it('sets preferences with empty or false defaults and permits clearing them', () => {
+    const cfg = new ConfigObj(stubEditor())
+    cfg.setConfig({ bkgd_url: 'paper.png', save_notice_done: true })
+    expect(cfg.pref('bkgd_url')).toBe('paper.png')
+    expect(cfg.pref('save_notice_done')).toBe(true)
+
+    cfg.setConfig({ bkgd_url: '', save_notice_done: false })
+    cfg.setConfig({ bkgd_url: 'other.png', save_notice_done: true }, { overwrite: false })
+    expect(cfg.pref('bkgd_url')).toBe('')
+    expect(cfg.pref('save_notice_done')).toBe(false)
+  })
+
   it('keeps explicit extensions after defaults without loading duplicates', () => {
     const cfg = new ConfigObj(stubEditor())
     cfg.setConfig({ extensions: ['ext-helloworld', 'ext-grid'] })
