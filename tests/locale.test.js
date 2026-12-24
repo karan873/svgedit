@@ -76,6 +76,13 @@ describe('locale loader', () => {
     expect(result.langParam).toBe('en')
   })
 
+  test('keeps the file type and URL placeholders in Hindi file prompts', async () => {
+    const { i18next } = await putLocale('hi', ['en', 'hi'])
+    expect(i18next.t('notification.saveFromBrowser', { type: 'PNG' })).toContain('PNG फ़ाइल')
+    expect(t('notification.retrieving')).toContain('“%s” से डेटा')
+    expect(t('notification.source_dialog_note')).toContain('.svg एक्सटेंशन')
+  })
+
   test('shows distinct Hindi actions and the conflicting IDs when pasting', async () => {
     const { i18next } = await putLocale('hi', ['en', 'hi'])
     expect(t('common.ok')).toBe('ठीक है')
