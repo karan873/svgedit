@@ -307,20 +307,20 @@ export default {
     featNotSupported: 'सुविधा असमर्थित है',
     enterNewImgURL: 'नई छवि URL दर्ज करें',
     defsFailOnSave: 'NOTE: Due to a bug in your browser, this image may appear wrong (missing gradients or elements). It will however appear correct once actually saved.',
-    loadingImage: 'Loading image, please wait...',
-    saveFromBrowser: "Select 'Save As...' in your browser (possibly via file menu or right-click context-menu) to save this image as a {{type}} file.",
+    loadingImage: 'छवि लोड हो रही है। कृपया प्रतीक्षा करें…',
+    saveFromBrowser: 'छवि को {{type}} फ़ाइल के रूप में सहेजने के लिए ब्राउज़र के फ़ाइल मेन्यू या राइट-क्लिक मेन्यू में “Save As…” चुनें।',
     noteTheseIssues: 'Also note the following issues: ',
     unsavedChanges: 'कुछ बदलाव अभी सहेजे नहीं गए हैं।',
     enterNewLinkURL: 'Enter the new hyperlink URL',
-    errorLoadingSVG: 'Error: Unable to load SVG data',
-    URLLoadFail: 'Unable to load from URL',
-    retrieving: "Retrieving '%s' ...",
-    popupWindowBlocked: 'Popup window may be blocked by browser',
+    errorLoadingSVG: 'SVG डेटा लोड नहीं हो सका।',
+    URLLoadFail: 'URL से डेटा लोड नहीं हो सका।',
+    retrieving: '“%s” से डेटा लाया जा रहा है…',
+    popupWindowBlocked: 'हो सकता है कि ब्राउज़र ने पॉप-अप विंडो रोक दी हो।',
     exportNoBlur: 'Blurred elements will appear as un-blurred',
     exportNoforeignObject: 'foreignObject elements will not appear',
     exportNoDashArray: 'Strokes will appear filled',
     exportNoText: 'Text may not appear as expected',
     editorPreferencesMsg: 'By default and where supported, SVG-Edit can store your editor preferences and SVG content locally on your machine so you do not need to add these back each time you load SVG-Edit. If, for privacy reasons, you do not wish to store this information on your machine, you can change away from the default option below.',
-    source_dialog_note: 'Copy the contents of this box into a text editor, then save the file with a .svg extension.'
+    source_dialog_note: 'इस बॉक्स की सामग्री को कॉपी करके टेक्स्ट एडिटर में पेस्ट करें। फिर फ़ाइल को .svg एक्सटेंशन के साथ सहेजें।'
   }
 }
