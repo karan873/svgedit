@@ -3,6 +3,7 @@ export default {
   dir: 'ltr',
   common: {
     ok: 'OK',
+    confirm: 'Ok',
     cancel: 'Cancel',
     key_backspace: 'Backspace',
     key_del: 'Del',

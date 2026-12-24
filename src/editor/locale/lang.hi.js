@@ -3,6 +3,7 @@ export default {
   dir: 'ltr',
   common: {
     ok: 'ठीक है',
+    confirm: 'पुष्टि करें',
     cancel: 'रद्द करें',
     key_backspace: 'बैकस्पेस',
     key_del: 'हटायें',
